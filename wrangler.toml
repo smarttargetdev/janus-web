@@ -1,10 +1,9 @@
 name = "janus-web"
-main = "source/index.ts"
 compatibility_date = "2026-11-27"
 compatibility_flags = ["nodejs_compat"]
 
 [assets]
-directory = "./distribution"
+directory = "./dist"
 
 [observability]
 enabled = true
