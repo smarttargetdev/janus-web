@@ -43,7 +43,7 @@ export function ConfigGate({ onConnected }: { onConnected: () => void }) {
             <input
               id="baseUrl"
               type="url"
-              placeholder="https://janus-webapi.seu-usuario.workers.dev"
+              placeholder="https://api.janus.smarttarget.com.br"
               value={baseUrl}
               onChange={(e) => setBaseUrl(e.target.value)}
               autoComplete="off"
