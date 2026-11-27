@@ -1,0 +1,1 @@
+{"root":["./source/App.tsx","./source/main.tsx","./source/types.ts","./source/api/client.ts","./source/components/CommandForm.tsx","./source/components/CommandHistory.tsx","./source/components/ConfigGate.tsx","./source/components/RecordingModal.tsx","./source/components/Sidebar.tsx"],"version":"5.9.3"}
