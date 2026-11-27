@@ -1,0 +1,14 @@
+name = "janus-web"
+main = "source/index.ts"
+compatibility_date = "2026-11-27"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./distribution"
+
+[observability]
+enabled = true
+
+[vars]
+FRONTEND_API_KEY = "dev-frontend-key-change-me"
+DEFAULT_POLL_INTERVAL_SECONDS = "15"
