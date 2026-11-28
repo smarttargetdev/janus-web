@@ -9,5 +9,4 @@ directory = "./dist"
 enabled = true
 
 [vars]
-FRONTEND_API_KEY = "dev-frontend-key-change-me"
 DEFAULT_POLL_INTERVAL_SECONDS = "15"
